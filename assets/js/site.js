@@ -7,7 +7,7 @@
 
   const root = document.documentElement;
   const STORAGE_KEY = "luj-site-look";
-  const GITHUB_ISSUES_NEW = "https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new";
+  const GITHUB_ISSUES_NEW = "https://github.com/ahmedxelemam-netizen/luj-download-manager-releases/issues/new";
   const themeBtn = document.getElementById("themeBtn");
 
   function systemLook() {
