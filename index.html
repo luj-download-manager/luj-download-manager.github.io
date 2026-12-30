@@ -9,9 +9,13 @@
   <meta name="theme-color" content="#ececec" media="(prefers-color-scheme: light)" />
 
   <link rel="canonical" href="https://luj-download-manager.github.io/" />
-  <link rel="icon" href="./assets/brand/favicon.ico" sizes="any" />
-  <link rel="icon" href="./assets/brand/icon-32.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/icon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/icon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="./assets/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="./assets/fonts/ibm-plex-sans-arabic-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -34,27 +38,38 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "LUJ Download Manager",
-    "url": "https://luj-download-manager.github.io/",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Windows 10, Windows 11 (64-bit)",
-    "softwareVersion": "0.1.5",
-    "fileSize": "161.2MB",
-    "inLanguage": ["en", "ar"],
-    "isAccessibleForFree": true,
-    "author": {
-      "@type": "Person",
-      "name": "ahmedxelemam-netizen",
-      "url": "https://github.com/ahmedxelemam-netizen"
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "downloadUrl": "https://github.com/ahmedxelemam-netizen/luj-download-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe",
-    "releaseNotes": "https://github.com/ahmedxelemam-netizen/luj-download-manager-releases/releases/latest"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "LUJ Download Manager",
+        "alternateName": ["LUJ", "luj-download-manager.github.io"],
+        "url": "https://luj-download-manager.github.io/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "LUJ Download Manager",
+        "url": "https://luj-download-manager.github.io/",
+        "image": "https://luj-download-manager.github.io/assets/brand/icon-512.png",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "softwareVersion": "0.1.5",
+        "fileSize": "161.2MB",
+        "inLanguage": ["en", "ar"],
+        "isAccessibleForFree": true,
+        "author": {
+          "@type": "Person",
+          "name": "ahmedxelemam-netizen",
+          "url": "https://github.com/ahmedxelemam-netizen"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "downloadUrl": "https://github.com/ahmedxelemam-netizen/luj-download-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe",
+        "releaseNotes": "https://github.com/ahmedxelemam-netizen/luj-download-manager-releases/releases/latest"
+      }
+    ]
   }
   </script>
 </head>
