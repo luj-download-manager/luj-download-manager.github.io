@@ -1,4 +1,4 @@
-/* LUJ Cloud Manager Website — Progressive Enhancement (~3 KB)
+/* LUJ Download Manager Website — Progressive Enhancement (~3 KB)
  * Core reading, OS dark/light theme, FAQ accordions, GitHub rating link, and downloads
  * work cleanly even when JavaScript is disabled.
  */
@@ -128,7 +128,7 @@
     if (!submitLink) return;
     const starsBar = "\u2605".repeat(selectedStars) + "\u2606".repeat(5 - selectedStars);
     const note = noteEl ? noteEl.value.trim() : "";
-    const title = `[${selectedTopic}] ${selectedStars}/5 — LUJ Cloud Manager v0.1.5`;
+    const title = `[${selectedTopic}] ${selectedStars}/5 — LUJ Download Manager v0.1.5`;
     const bodyLines = [
       `**Rating:** ${starsBar} (${selectedStars}/5)`,
       `**Topic:** ${selectedTopic}`,
