@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luj-cloud-manager.github.io/sitemap.xml
+Sitemap: https://luj-download-manager.github.io/sitemap.xml
