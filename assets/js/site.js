@@ -128,11 +128,11 @@
     if (!submitLink) return;
     const starsBar = "\u2605".repeat(selectedStars) + "\u2606".repeat(5 - selectedStars);
     const note = noteEl ? noteEl.value.trim() : "";
-    const title = `[${selectedTopic}] ${selectedStars}/5 — LUJ Download Manager v0.1.5`;
+    const title = `[${selectedTopic}] ${selectedStars}/5 — LUJ Download Manager v0.1.6`;
     const bodyLines = [
       `**Rating:** ${starsBar} (${selectedStars}/5)`,
       `**Topic:** ${selectedTopic}`,
-      `**App Version:** v0.1.5`,
+      `**App Version:** v0.1.6`,
       "",
       note ? `**Comment:**\n${note}` : "**Comment:**\n(Add your thoughts here before submitting.)",
     ];
